@@ -1,0 +1,14 @@
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\bin\Debug\net9.0\PrimerPracticoVentas.exe
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\bin\Debug\net9.0\PrimerPracticoVentas.deps.json
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\bin\Debug\net9.0\PrimerPracticoVentas.runtimeconfig.json
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\bin\Debug\net9.0\PrimerPracticoVentas.dll
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\bin\Debug\net9.0\PrimerPracticoVentas.pdb
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.AssemblyInfoInputs.cache
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.AssemblyInfo.cs
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.csproj.CoreCompileInputs.cache
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.dll
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\refint\PrimerPracticoVentas.dll
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.pdb
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\PrimerPracticoVentas.genruntimeconfig.cache
+c:\Users\gisir\OneDrive\Desktop\PrimerPracticoVentas\obj\Debug\net9.0\ref\PrimerPracticoVentas.dll

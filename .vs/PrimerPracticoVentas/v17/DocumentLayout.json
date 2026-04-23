@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gisir\\OneDrive\\Desktop\\PrimerPracticoVentas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5288F2C9-A7C9-1E5F-D89A-0E03EF9C16D0}|PrimerPracticoVentas.csproj|c:\\users\\gisir\\onedrive\\desktop\\primerpracticoventas\\primerpracticoventas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5288F2C9-A7C9-1E5F-D89A-0E03EF9C16D0}|PrimerPracticoVentas.csproj|solutionrelative:primerpracticoventas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrimerPracticoVentas",
+              "DocumentMoniker": "C:\\Users\\gisir\\OneDrive\\Desktop\\PrimerPracticoVentas\\PrimerPracticoVentas.csproj",
+              "RelativeDocumentMoniker": "PrimerPracticoVentas.csproj",
+              "ToolTip": "C:\\Users\\gisir\\OneDrive\\Desktop\\PrimerPracticoVentas\\PrimerPracticoVentas.csproj",
+              "RelativeToolTip": "PrimerPracticoVentas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T14:30:31.375Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
